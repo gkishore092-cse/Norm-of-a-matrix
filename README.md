@@ -24,8 +24,7 @@ print(norm_of_matrix)
 # 2-Norm of a Matrix
 '''
 Program to find 2-norm of a matrix.
-Developed by: JAGADEESH.A
-RegisterNumber: 212224230098
+
 '''
 import os
 os.environ["OPENBLAS_NUM_THREADS"]="1"
